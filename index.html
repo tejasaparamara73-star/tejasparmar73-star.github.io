@@ -1,40 +1,93 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tejas Parmar Portfolio</title>
+
 <style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
 body{
 font-family:Arial,sans-serif;
-margin:0;
-background:#f5f5f5;
+background:#f4f4f4;
+line-height:1.6;
 }
+
 header{
 background:#0077ff;
 color:white;
 text-align:center;
 padding:30px;
 }
+
+header img{
+width:150px;
+height:150px;
+border-radius:50%;
+border:4px solid white;
+object-fit:cover;
+}
+
 section{
 background:white;
 margin:20px;
 padding:20px;
 border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
 }
+
 h2{
 color:#0077ff;
+margin-bottom:10px;
+}
+
+ul{
+padding-left:20px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#222;
+color:white;
+margin-top:20px;
+}
+
+.btn{
+display:inline-block;
+background:#0077ff;
+color:white;
+padding:10px 20px;
+text-decoration:none;
+border-radius:5px;
+margin-top:10px;
+}
+
+.btn:hover{
+background:#0055cc;
 }
 </style>
 </head>
+
 <body>
 
 <header>
+<img src="photo.jpg" alt="Profile Photo">
 <h1>Tejas Parmar</h1>
 <p>Diploma Electrical Engineering Student</p>
 </header>
 
 <section>
 <h2>About Me</h2>
-<p>I am a Diploma Electrical Engineering student learning HTML, CSS, Git and GitHub.</p>
+<p>
+I am a Diploma Electrical Engineering student.
+I am learning HTML, CSS, Git and GitHub and building projects to improve my web development skills.
+</p>
 </section>
 
 <section>
@@ -54,7 +107,10 @@ color:#0077ff;
 
 <section>
 <h2>Projects</h2>
-<p>Simple HTML Website</p>
+<ul>
+<li>Simple HTML Website</li>
+<li>GitHub Portfolio Website</li>
+</ul>
 </section>
 
 <section>
@@ -62,6 +118,17 @@ color:#0077ff;
 <p>Email: tejasaparamara73@gmail.com</p>
 <p>Phone: 8140968615</p>
 </section>
+
+<section>
+<h2>GitHub Profile</h2>
+<a class="btn" href="https://github.com/tejasaparamara73-star" target="_blank">
+Visit My GitHub
+</a>
+</section>
+
+<footer>
+<p>© 2026 Tejas Parmar | Portfolio Website</p>
+</footer>
 
 </body>
 </html>
